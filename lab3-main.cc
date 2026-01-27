@@ -10,7 +10,7 @@ struct CardType {
 void PrintCard(CardType card) {
     std::cout << "This function is not done" << std::endl;
     // Implement the print routine here
-
+myCard1, myCard2, myCard3, myCard4;
 }
 
 
