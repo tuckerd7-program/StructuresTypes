@@ -3,15 +3,13 @@
 // Put the enum and struct type defitions here
 enum suitypes {HEARTS, CLUBS, DIAMONDS};
 struct CardType {
-	int myCard1;
-	int myCard2;
-	int myCard3;
-	int myCard4;
+	int rank;
 	};
 
 void PrintCard(CardType card) {
     std::cout << "This function is not done" << std::endl;
     // Implement the print routine here
+
 }
 
 
