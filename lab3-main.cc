@@ -4,6 +4,7 @@
 enum suitypes {HEARTS, CLUBS, DIAMONDS};
 struct CardType {
 	int rank;
+	string suit;
 	};
 
 void PrintCard(CardType card) {
