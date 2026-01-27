@@ -2,6 +2,7 @@
 
 // Put the enum and struct type defitions here
 enum suitypes {HEARTS, CLUBS, DIAMONDS};
+enum rank {2, 11, 1, 17};
 struct CardType {
 	int myCard1;
 	int myCard2;
