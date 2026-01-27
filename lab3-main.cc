@@ -7,7 +7,7 @@ struct CardType {
 	int myCard2;
 	int myCard3;
 	int myCard4;
-}
+	};
 
 void PrintCard(CardType card) {
     std::cout << "This function is not done" << std::endl;
