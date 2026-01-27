@@ -1,7 +1,7 @@
 #include<iostream>
 
 // Put the enum and struct type defitions here
-
+enum suitypes {HEARTS, CLUBS, DIAMONDS};
 
 void PrintCard(CardType card) {
     std::cout << "This function is not done" << std::endl;
