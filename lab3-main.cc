@@ -4,14 +4,52 @@
 enum suitypes {HEARTS, CLUBS, DIAMONDS};
 struct CardType {
 	int rank;
-	int suit;
+	suitypes suit;
 	};
 
 void PrintCard(CardType card) {
-    std::cout << "This function is not done" << std::endl;
-    // Implement the print routine here
-myCard1, myCard2, myCard3, myCard4;
+	switch (card.rank) {
+		case 1: std::cout << "A";
+		break;
+		case 2: std::cout << "2";
+		break;
+		case 3: std::cout << "3";
+		break;
+		case 4: std::cout << "4";
+		break;
+		case 5: std::cout << "5";
+		break;
+		case 6: std::cout << "6";
+		break;
+		case 7: std::cout << "7";
+		break;
+		case 8: std::cout << "8";
+		break;
+		case 9: std::cout << "9";
+		break;
+		case 10: std::cout << "T";
+		break;
+		case 11: std::cout << "J";
+		break;
+		case 12: std::cout << "Q";
+		break;
+		case 13: std::cout << "K";
+		break;
+		default: std::cout << "Illegal Rank";
+	}
+	switch (card.suit) {
+		case HEARTS: std::cout << "H";
+		break;
+		case CLUBS: std::cout << "C";
+		break;
+		case DIAMONDS: std::cout << "D";
+		break;
+		default: std::cout << "Not a suit";
+		break;
+		}
+	std::cout << std::endl;
 }
+
 
 
 int main() {
